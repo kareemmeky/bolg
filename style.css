@@ -1,0 +1,769 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+body {
+    font-family: 'Arial', sans-serif; /* أو أي خط عربي تفضله */
+    text-align: right; /* محاذاة النص لليمين */
+}
+
+nav{
+    padding: 3px;
+    display: flex;
+    justify-content: space-between;
+    /* gap: 6px; */
+    align-items: center;
+    background-color:rgb(133, 184, 244);
+}
+
+.logo,.nav_center ul,.minew_wit{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap:wrap-reverse;
+    
+}
+
+ 
+.logo h1{
+    font-weight: bolder;
+   font-size: 23px;
+
+}
+
+.logo_img{
+
+    width: 70px;
+    
+    height: 70px;
+    border-radius: 100%;
+
+}
+.logo_img img{
+    border-radius: 100%;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+
+}
+/* * */
+.minew_wit{
+    justify-content: space-between;
+   display: flex;
+   flex-wrap: wrap-reverse;
+    /* width: 70%; */
+    align-items: center;
+}
+
+
+.nav_center ul{
+    gap: 10px;
+    list-style: none;
+      display: flex;
+   flex-wrap: nowrap;
+
+
+}
+.nav_center ul li {
+
+   
+}
+.nav_center ul li a{
+    color: black;
+  display: inline-block;
+
+    font-weight: bolder;
+    text-decoration: none;
+    padding: 5px 7px;
+    transition: .6s;
+    border-radius: 20px;
+    border: solid 3px initial;
+}
+
+
+
+.nav_center ul li a:hover{
+    background-color: blue;
+    border-color:greenyellow;
+    color: aliceblue;
+}
+
+.nav_button{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+.nav_button button{
+
+    padding: 2px 8px;
+    border: none;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.5s;
+    background-color:rgb(234, 232, 232);
+
+}
+
+
+.nav_button button a{
+text-decoration: none;
+}
+
+
+
+.nav_button button:hover{
+    background-color: rgb(255, 255, 255);
+    
+}
+
+
+/* !!!!!!!!!!!!!!!! */
+/* !!!!!!!!!!!!111 */
+
+.section1{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  /* height: 100vh; */
+  width: 100%;
+  flex-wrap: wrap;
+
+}
+
+
+.section1_content{
+    width: 600px;
+}
+
+.section1_content h2{
+
+    font-weight: bolder;
+    font-size: 40px;
+}
+
+.section1_content p {
+
+    font-weight: bold;
+    /* font-size: 30px; */
+}
+
+
+.section1_content p span{
+
+    font-weight: bolder;
+    color: blue;
+  
+}
+.stats_container h4{
+    font-weight: bold;
+    margin: 0;
+}
+
+
+.stats_container p{
+    margin-bottom: 20;
+    font-weight: bold;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.section1_content h3,.section3 h3{
+    color:brown;
+    font-size: 30px;
+    font-weight: bolder;
+
+}
+
+.section1_content ul li span{
+    
+    font-weight: bolder;
+font-size: 19px;
+}
+
+
+.section1_img{
+background-repeat: no-repeat;
+
+    width: 400px;
+    /* height: 400px; */
+
+}
+
+
+.section1_img img{
+
+
+background-repeat: no-repeat;
+
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+ 
+}
+
+
+
+/* !!!!!!!!!!!! */
+
+.section2{
+
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10px;
+  background-color: #e8f8f8;
+  margin-top: 10px;
+   align-items: center;
+height: auto;
+}
+
+
+.section2 div{
+  padding: 10px;
+   width: 340px;
+   background-color: rgb(196, 226, 252);
+   border-radius: 20px;
+transition: 0.5s;
+
+}
+
+.section2 div:hover{
+   background-color: rgb(174, 213, 247);
+
+
+}
+.section2 div ul{
+    list-style: none;
+}
+
+.section2 div ul li span{
+    font-weight: 500;
+    font-size: 18px;
+  
+
+}
+
+
+
+
+
+.section3{
+    margin-top: 10px;
+    background-color: bisque;
+    padding-right:6px ;
+    padding: 10px;
+}
+
+
+.section3 h3{
+    color: blue;
+
+}
+
+.section3 ul li span,.section3 .cta_section p{
+    font-weight: bold;
+    font-size: 18px;
+}
+.section3 .cta_section p{
+    color: rgb(255, 0, 0);
+   font-weight: 200;
+   margin: 0;
+
+    
+}
+
+
+.section3 .cta_section a{
+    color: rgb(30, 0, 255);
+   font-weight: 200;
+   margin: 0;
+   margin-bottom: 10;
+   text-decoration: none;
+   
+    
+}
+
+.section3 .cta_section a span{
+
+   font-size: 20px;
+    
+}
+
+
+/* !!!!!!!!!!! */
+/* !!!!!!!!!! */
+
+
+.section4 h3{
+    margin: 10px;
+    font-size: 34px;
+
+}
+
+
+.section4 .section_divs_all{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+
+}
+
+
+
+.section4 .section_divs_all{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    
+    
+
+}
+
+.section4_div1{
+
+    
+}
+
+
+
+
+
+
+.content_obchans{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+.content_obchans div{
+    padding: 10px;
+   height: 160px;
+     border-radius: 10px;
+     width: 300px;
+    background-color: rgb(236, 239, 239);
+    transition: 0.5s;
+    font-weight: bold;
+    font-size: 17px;
+
+}
+
+
+.content_obchans div h4{
+    color: blue;
+    font-weight: bolder;
+}
+.content_obchans div:hover{
+   
+
+    background-color: rgb(201, 231, 231);
+}
+
+
+
+.section4_div1 .imgs{
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+justify-content: space-between;
+
+
+
+}
+
+.section4_div1 .imgs img{
+width: 240px;
+height: 200px;
+border-radius: 10px;
+ 
+    transition: 0.5s;
+ cursor: pointer;
+ 
+}
+
+
+.content_obchans_end{
+    font-size: 20px;
+}
+
+
+.content_obchans_end p{
+ color: blue;
+}
+.content_obchans_end .ALhage{
+    font-size: 25px;
+    border: 2px solid rgb(2, 2, 1);
+    background-color: rgb(90, 255, 104);
+    text-decoration: none;
+    padding: 4px 5px;
+    display: inline-block;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+
+.content_obchans_end .ALhage:hover{
+    background-color: rgb(16, 252, 35);
+    color: black;
+    
+
+}
+
+.section4_div1 .imgs img {
+    width: 240px;
+    height: 200px;
+    border-radius: 10px;
+    cursor: pointer;
+    /* الشفافية العادية */
+    opacity: 0.7; 
+    transition: all 0.4s ease-in-out;
+    object-fit: cover;
+}
+
+.section4_div1 .imgs img:hover {
+    /* الصورة تنور بالكامل */
+    opacity: 1; 
+    /* حركة زووم بسيطة */
+    transform: scale(1.05); 
+    /* ضل ناعم */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); 
+}
+
+
+
+
+.section5,.section6{ 
+ padding: 10px;
+}
+
+
+/* !!!!!!!!!!!!!!!1 */
+
+/* !!!!!!!!!!!!! */
+/* !!!!!!!!! */
+.contact-social {
+  padding: 60px 20px;
+  background: #8faced;
+  color: #fff;
+  text-align: center;
+}
+
+.contact-social h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.contact-info a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+  
+}
+
+.contact-info a:hover {
+  color: #000000;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  
+}
+
+.social-links a {
+  width: 50px;
+  height: 50px;
+  background: #1e293b;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #38bdf8;
+  transform: translateY(-5px);
+}
+
+@media (max-width: 600px) {
+  .contact-info {
+    flex-direction: column;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:1046px) {
+    .section1{
+    padding: 10px;
+   
+  height: auto;
+  width: 100%;
+ 
+
+}
+
+.section1_img{
+ 
+
+    width: 100%;
+    /* height: 400px; */
+
+}
+
+    .section1_content{
+    width: 100%;
+}
+
+
+
+
+
+
+}
+
+
+
+@media (max-width:922px) {
+    
+.logo,.nav_center ul,.minew_wit{
+
+    gap: 5px;
+    flex-wrap:wrap-reverse;
+    
+}
+ 
+    .nav_button button{
+    padding: 1px 5px;
+    font-weight: normal;
+    font-size: 14px;
+  
+}
+
+.nav_center ul li a{
+   
+    font-weight: bold;
+ font-size: 12px;
+    padding: 2px 4px;
+
+}
+   
+}
+
+@media (max-width:714px) {
+
+    .section2 div{
+  padding: 10px;
+   width:100%;
+}
+
+}
+
+@media (max-width:666px) {
+    
+.logo,.nav_center ul,.minew_wit{
+
+    gap: 4px;
+
+    
+}
+ 
+    .logo h1{
+    font-weight: bolder;
+   font-size: 15px;
+
+}
+
+.logo_img{
+
+    width: 40px;
+    
+    height: 40px;
+
+
+}
+
+    .nav_button button{
+    padding: 1px 5px;
+    font-weight: normal;
+    font-size: 13px;
+    font-weight: bolder;
+  
+}
+
+.nav_center ul li a{
+   
+    font-weight: bold;
+ font-size: 13px;
+    padding: 2px 4px;
+
+}
+   
+}
+
+@media (max-width:640px) {
+.nav_button{
+    width: 90%;
+}
+
+
+
+
+.content_obchans div{
+  
+     width: 100%;
+   
+
+}
+}
+
+
+@media (max-width:520px) {
+
+.section4_div1 .imgs{
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+justify-content: space-between;
+width: 100%;
+
+
+}
+
+.section4_div1 .imgs img{
+width: 100%;
+height: 200px;
+border-radius: 10px;
+ 
+    transition: 0.5s;
+ cursor: pointer;
+ 
+}
+}
+
+
+
+@media (max-width:472px) {
+
+    
+.section3 h3{
+    color: blue;
+    font-size: 20px;
+
+}
+
+.section3 ul li span,.section3 .cta_section p{
+    font-weight: 200;
+    font-size: 15px;
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:400px) {
+
+.section1_content h2{
+
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.section1_content p {
+
+    font-weight: 200;
+}
+.section1_content ul li span{
+    
+    font-weight: bold;
+    font-size: 10px;
+}
+
+}

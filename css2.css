@@ -1,0 +1,318 @@
+
+*{
+    margin: 0;padding: 0;
+     box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* أو أي خط عربي تفضله */
+    text-align: right; /* محاذاة النص لليمين */
+}
+
+/* !!!!!!!!!! */
+.start{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.start a{
+   text-decoration: none;  
+ border: 3px solid blue;
+ padding: 3px 10px;
+ border-radius: 10px;
+ color: black;
+ font-weight: bold;
+ font-size: 20px;
+
+}
+
+.start .end{
+ background-color:rgb(232, 146, 146);
+}
+.start .sef{
+ background-color:rgb(36, 122, 0);
+ color: white;
+}
+
+
+.section1{
+    padding: 6px;
+
+}
+.section1 h1{
+   font-size: 50px;
+   text-align: center;
+   font-weight: bolder;
+   border: solid 3px black;
+   background-color: bisque;
+   border-radius: 21px;
+   transition: 0.2s;
+}
+
+
+.section1 .imgs{
+  
+    width: 100%;
+    height: 400px;
+
+}
+
+.section1 .imgs img{
+    width: 100%;
+    height: 100%;
+  border-radius: 7px;
+  /* object-fit: cover; */
+  /* object-fit: contain; */
+}
+
+.section1 .content h2{
+   /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    /* font-size: 20px; */
+    font-weight: bolder;
+    margin: 0;
+
+}
+
+.section1 .content  span{
+   color: rgb(255, 145, 0);
+   font-size: 20px;
+   font-weight: bolder;
+
+}
+
+.section1 .content p{
+   /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    font-size: 17px;
+    font-weight: bold;
+   
+    margin-bottom: 10px;
+    margin-top: 5px;
+
+}
+
+.section1 .content ul{
+  list-style: none;
+  background-color: antiquewhite;
+  padding: 10px;
+ border-radius: 10PX;
+}
+
+.section1 .content ul h4{
+ font-weight: bolder;
+ font-size: 24px;
+}
+.section1 .content ul li{
+ font-weight: bold;
+ margin-top: 10px;
+}
+
+/* !!!!!! */
+
+.section2{
+    padding: 8px;
+}
+
+.section2_cards{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.section2_cards_card{
+    background-color: rgb(245, 226, 201);
+    width: 250px;
+border-radius: 20px;
+ /* height: 400px; */
+ 
+    
+
+}
+
+.section2_cards_card_img{
+width: 100%;
+object-fit: cover;
+object-fit: contain;
+border-radius: 20px;
+height: 300px;
+
+}
+
+.section2_cards_card_img img{
+border-radius: 20px 20px 0px 0px;
+
+    width: 100%;
+    height: 100%;
+}
+.section2_cards_card_text{
+    padding: 5px;
+}
+.section2_cards_card_text h4{
+    font-weight: bolder;
+    font-size: 25px;
+
+}
+.section2_cards_card_text p{
+    font-weight: bold;
+}
+
+.section2_content{
+    margin-top: 30px;
+}
+
+.section2_content div{
+     background-color: rgb(247, 239, 228);
+     padding: 10px;
+     transition: 0.3s;
+          font-weight: bold;
+     font-size: 20px;
+}
+
+.section2_content div:hover{
+     background-color: rgb(242, 219, 187);
+
+}
+
+
+/* !!!!!!!!!!!!!! */
+.section3{
+    padding: 10px;
+
+}
+
+.section3 h2{
+    font-weight: bolder;
+}
+
+.section3 ul {
+    list-style: none;
+}
+.section3 ul li{
+    background-color: beige;
+    padding: 10px;
+    margin-bottom: 10px;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+
+.section3 ul li:hover{
+    background-color: rgb(244, 244, 164);
+   
+ 
+}
+.section3 ul li h4 {
+    font-weight: bold;
+}
+.section3 ul li p {
+    font-weight: 400;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+/* !!!!!!!!!!!!!!!!!!! */
+.register {
+  padding: 50px 20px;
+  background: #f8fafc;
+  direction: rtl;
+}
+
+.register h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.register-form {
+  max-width: 700px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  width: calc(50% - 10px);
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full {
+  width: 100%;
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input, select, textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #0ea5e9;
+  color: #fff;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0284c7;
+}
+
+@media (max-width: 600px) {
+  .form-group {
+    width: 100%;
+  }
+}
+
+/* !!!!!!!!!!!!!! */
+/* !!!!!!! */
+
+@media (max-width:522px) {
+
+    .section2_cards_card{
+ 
+    width: 100%;
+
+ 
+    
+
+}
+
+.section2_cards_card_img{
+width: 100%;
+
+height: 300px;
+
+}
+
+.section2_cards_card_img img{
+border-radius: 20px 20px 0px 0px;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+}
